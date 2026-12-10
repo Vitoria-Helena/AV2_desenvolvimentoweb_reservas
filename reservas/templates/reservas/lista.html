@@ -1,0 +1,51 @@
+
+{% extends 'reservas/base.html' %}
+
+{% block titulo %}
+Lista de Reservas - Sistema de Reservas
+{% endblock %}
+
+{% block conteudo %}
+
+<h2>Reservas cadastradas</h2>
+<p>Confira abaixo a lista de reservas cadastradas no sistema:</p>
+
+{% if reservas %}
+
+<div class="tabela-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Hóspede</th>
+                <th>Tipo de quarto</th>
+                <th>Qtd. hóspedes</th>
+                <th>Entrada</th>
+                <th>Saída</th>
+                <th>Valor da diária</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for reserva in reservas %}
+            <tr>
+                <td>{{ reserva.hospede.nome }}</td>
+                <td>{{ reserva.tipo_quarto.nome }}</td>
+                <td>{{ reserva.num_hospedes }}</td>
+                <td>{{ reserva.data_entrada|date:"d/m/Y" }}</td>
+                <td>{{ reserva.data_saida|date:"d/m/Y" }}</td>
+                <td>R$ {{ reserva.valor_diaria }}</td>
+                <td>{{ reserva.get_status_display }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+{% else %}
+
+<p>Nenhuma reserva cadastrada.</p>
+
+{% endif %}
+
+{% endblock %}

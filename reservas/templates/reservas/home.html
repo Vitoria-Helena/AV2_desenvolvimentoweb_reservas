@@ -1,0 +1,48 @@
+
+{% extends 'reservas/base.html' %}
+
+{% block titulo %}
+Painel - Sistema de Reservas
+{% endblock %}
+
+{% block conteudo %}
+
+    <h2>Painel geral</h2>
+
+    <p>
+        Bem-vindo ao sistema de gerenciamento de reservas.
+        Aqui você pode visualizar e alterar informações sobre reservas,
+        check-ins, check-outs e muito mais.
+    </p>
+
+    <section>
+        <h3>Total de Reservas</h3>
+        <p>{{ total_reservas }}</p>
+    </section>
+
+    <section>
+        <h3>Reservas confirmadas</h3>
+        <p>{{ confirmadas }}</p>
+    </section>
+
+    <section>
+        <h3>Check-ins realizados</h3>
+        <p>{{ checkins }}</p>
+    </section>
+
+    <section>
+        <h3>Check-outs realizados</h3>
+        <p>{{ checkouts }}</p>
+    </section>
+
+    <section>
+        <h3>Reservas canceladas</h3>
+        <p>{{ canceladas }}</p>
+    </section>
+
+    <section>
+        <h3>No-shows</h3>
+        <p>{{ no_shows }}</p>
+    </section>
+
+{% endblock %}

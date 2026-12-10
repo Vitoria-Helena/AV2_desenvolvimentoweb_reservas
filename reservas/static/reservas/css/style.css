@@ -1,0 +1,143 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #173b57;
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d5e1e9;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+main h2 {
+    color: #173b57;
+    margin-bottom: 12px;
+}
+
+main > p {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Indicadores do painel */
+section {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    width: 31%;
+    min-height: 130px;
+    margin: 0 1% 20px 0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #2878a8;
+}
+
+section h3 {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: #173b57;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header {
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    section {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    main {
+        margin-top: 25px;
+    }
+}
+
+/* Tabela de reservas */
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background-color: #173b57;
+    color: white;
+}
+
+th, td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #e5e5e5;
+    white-space: nowrap;
+}
+
+th {
+    font-size: 14px;
+}
+
+td {
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #f0f5f8;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}

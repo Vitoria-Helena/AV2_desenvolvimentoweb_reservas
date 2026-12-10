@@ -1,0 +1,29 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Sistema de Reservas{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'reservas/css/style.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Gerenciamento de Reservas</h1>
+        <p>Administração da pousada</p>
+    </header>
+
+    <main>
+        {% block conteudo %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>@Hardman & Chicout - Sistema de Reservas</p>
+    </footer>
+
+</body>
+</html>
